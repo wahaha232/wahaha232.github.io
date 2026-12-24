@@ -25,3 +25,13 @@ aa573985fe107ca8ec6787c9806874428672617a:shibuya/privacy.html:generic-api-key:18
 aa573985fe107ca8ec6787c9806874428672617a:shibuya/index.html:generic-api-key:622
 2ca003f0ae12ade57df8e21af8fe4dd7783166b1:fr/index.html:generic-api-key:150
 2ca003f0ae12ade57df8e21af8fe4dd7783166b1:es/index.html:generic-api-key:150
+# 舊版首頁的 OpenWeatherMap 金鑰：2026-12-24 已在 OpenWeatherMap 停用（Inactive），現行網頁未使用
+6e986ff85365ae86e0050f486d54dac1e51112bc:index.html:generic-api-key:216
+be3d42b4d21f723b5062d047ed4dc1ca87c52046:index.html:generic-api-key:20
+3e8c283a694e7fea4c40073d015a3b70e9b35a14:index.html:generic-api-key:27
+bb5ef7561a37d9fba0a700b79185407729f063e2:index.html:generic-api-key:127
+777d682d36777e099d57e5b69e6887eb3a4c8c0b:index.html:generic-api-key:72
+777d682d36777e099d57e5b69e6887eb3a4c8c0b:index.html:generic-api-key:89
+777d682d36777e099d57e5b69e6887eb3a4c8c0b:index.html:generic-api-key:106
+4422ee7a4a1cbd24662f7ef596a8a2f4c16f23d0:index.html:generic-api-key:127
+7fd8100f081b9cc3d395293c287cc217fec0931a:index.html:generic-api-key:95
