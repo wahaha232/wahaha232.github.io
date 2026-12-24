@@ -354,7 +354,7 @@ a {
 .ad-slot--rect        { max-width: 300px; } /* 300×250 矩形 */
 .ad-slot--banner      { max-width: 320px; } /* 320×100 手機橫幅 */
 
-/* 空版位不顯示標籤；第三方廣告由 js/consent.js 於同意後注入。 */
+/* 空版位不顯示標籤。 */
 .ad-slot__label {
   display: none;
 }
@@ -874,35 +874,6 @@ a {
 /* ═══════════════════════════════════════════════════════════════
    第三方廣告網路（同意後由 js/consent.js 注入，置於 iframe 內）
    ═══════════════════════════════════════════════════════════════ */
-
-.thirdparty-ads {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 20px;
-  margin: 30px auto;
-}
-
-/* Homepage anchor where consent.js injects the ad frames. */
-.thirdparty-ad-slot {
-  display: block;
-  margin: 30px auto;
-}
-
-/* Each network renders in its own iframe; height is set by JS to the content
-   height so every ad is fully visible with no scrollbar. Two frames sit side by
-   side at equal width, and stack only when the row is too narrow. */
-.thirdparty-ads__frame {
-  display: block;
-  flex: 1 1 320px;
-  min-width: 0;
-  width: 100%;
-  max-width: 728px;
-  min-height: 90px;
-  border: 0;
-  background: transparent;
-}
 
 /* ═══════════════════════════════════════════════════════════════
    Device-adaptive tweaks (classes set by js/device.js)

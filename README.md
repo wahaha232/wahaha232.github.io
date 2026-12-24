@@ -28,10 +28,7 @@ no DOM) + `js/<game>-ui.js` (UI) + its own `css/<game>.css` (or the shared
 ## Homepage
 
 The homepage (`index.html`) is real HTML (not an image): a hero with an `<h1>`, a
-Featured Games grid and the mobile nav toggle. The ad area sits
-below the featured games (before the footer); `js/consent.js` injects each third-party ad
-network into its own iframe only after consent and auto-sizes it so every ad is visible
-without a scrollbar.
+Featured Games grid and the mobile nav toggle.
 
 ## Localization
 
@@ -41,16 +38,9 @@ are English-only; the localized category pages link through to them.
 
 ## Cookies & advertising
 
-This site does **not** use Google Analytics; Google AdSense is under review and not loaded yet. Advertising is delivered by
-third-party ad networks, loaded **only after the visitor accepts** the cookie notice.
-`js/consent.js` shows an accept/decline banner (`localStorage`, key `playhub-consent-v1`)
-and, on acceptance, injects each ad network into its own sandboxed iframe (so their
-`document.write` cannot overwrite the page) sized to fit its content:
-
-- `profitableratecpmnetwork.com` via `invoke.js` + `<div id="container-7d9bb8a39fc580ee58de14d8a8e63eab">`.
-- `highrevenueformat.com` via `atOptions` + `invoke.js` (300×250 iframe).
-
-The Privacy Policy (en/es/fr) describes these third-party advertising cookies.
+This site does **not** use Google Analytics. Google AdSense is the only ad provider; it is
+under review and not loaded yet, so no ad code runs on the site. `js/consent.js` shows an
+accept/decline banner and stores the choice (`localStorage`, key `playhub-consent-v1`).
 
 ## Engine tests
 
@@ -77,7 +67,7 @@ npm test
 │   └── chess.css / ludo.css / backgammon.css / morris.css
 │       / dominoes.css / battleship.css / snakes-ladders.css
 ├── js/
-│   ├── consent.js        # cookie banner + third-party ad-network gating
+│   ├── consent.js        # cookie consent banner
 │   ├── games.js          # game data (used by board-games.html)
 │   ├── main.js           # card generator (board-games grid)
 │   └── <game>.js + <game>-ui.js
