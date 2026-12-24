@@ -41,7 +41,7 @@ are English-only; the localized category pages link through to them.
 
 ## Cookies & advertising
 
-This site does **not** use Google AdSense or Google Analytics. Advertising is delivered by
+This site does **not** use Google Analytics; Google AdSense is under review and not loaded yet. Advertising is delivered by
 third-party ad networks, loaded **only after the visitor accepts** the cookie notice.
 `js/consent.js` shows an accept/decline banner (`localStorage`, key `playhub-consent-v1`)
 and, on acceptance, injects each ad network into its own sandboxed iframe (so their

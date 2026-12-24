@@ -1,7 +1,7 @@
 // ═══════════════════════════════════════════════════════════════
 // PlayHub — Cookie consent banner + gating for third-party ad networks
 //
-// This site does NOT use Google AdSense or Google Analytics.
+// No Google Analytics. Google AdSense is under review and not loaded yet.
 // Advertising is delivered by third-party ad networks that are injected
 // ONLY after the visitor accepts. Each network renders in its own iframe
 // (srcdoc) so its document.write cannot overwrite the page, and each frame

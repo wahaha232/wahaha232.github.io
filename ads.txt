@@ -1,5 +1,1 @@
-# ads.txt — PlayHub (https://wahaha232.github.io/)
-#
-# This site does not use Google AdSense. Its advertising is delivered by
-# third-party ad networks that do not require authorized-seller records in
-# ads.txt, so no seller lines are listed here.
+google.com, pub-1512317781873771, DIRECT, f08c47fec0942fa0
