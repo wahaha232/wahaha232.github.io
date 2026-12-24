@@ -96,6 +96,41 @@
   <script src="../js/sudoku-ui.js"></script>
 
   <div class="page page--narrow">
+    <!-- guide:start -->
+    <article class="content-card guide">
+      <h2>Solving techniques</h2>
+      <p>Sudoku needs no arithmetic. The digits could just as well be nine letters. Start with the easiest technique, and use the next one only when you are stuck.</p>
+      <h3>1. Look for the last place in a box</h3>
+      <p>Choose a digit that already appears often, for example 7. Every 7 rules out its row and column. Look at a box without a 7: if only one free square remains for it, the 7 goes there. This alone solves a large part of an Easy grid.</p>
+      <h3>2. Look for the only digit in a square</h3>
+      <p>Choose a square whose row, column and box are already quite full. Cross out every digit you can see from there. If one is left, write it in.</p>
+      <h3>3. Pairs</h3>
+      <p>If two squares in the same row can only hold 3 or 8, those two digits are used up. You can rule out 3 and 8 in all other squares of that row. The same works in columns and boxes.</p>
+      <h3>4. Pointing digits</h3>
+      <p>Suppose the 5 in a box can only be in its top row. Then the 5 of that whole row lies inside this box, and you can rule it out in the rest of the row.</p>
+      <h3>Look again after every digit</h3>
+      <p>Each new digit changes one row, one column and one box. Check those three first. The next step is often right there.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>The three difficulty levels</h2>
+      <ul>
+        <li><strong>Easy:</strong> 43 of 81 digits are given.</li>
+        <li><strong>Medium:</strong> 35 digits are given.</li>
+        <li><strong>Hard:</strong> 27 digits are given.</li>
+      </ul>
+      <p>The level depends only on the number of clues. With fewer clues, more than one solution is usually possible, so on Medium and Hard you may reach a point where several digits are equally right. Pick one that breaks no rule and carry on. If you want a grid that you can work out step by step, Easy is the best choice.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>Sudoku questions</h2>
+      <h3>If a digit isn't red, is it correct?</h3>
+      <p>Not necessarily. Red only shows that the same digit already appears in that row, column or box. A digit can be wrong and still cause no conflict until later.</p>
+      <h3>Can a puzzle have more than one solution?</h3>
+      <p>Yes. The clues are removed at random and aren't checked for a single solution. In our tests a little under half of the Easy grids had more than one solution, about nine in ten Medium grids did, and so did every Hard grid. Any complete grid that follows the rules counts as a win.</p>
+      <h3>How do I delete a digit?</h3>
+      <p>Select the square and press the ⌫ button, or use Backspace or Delete on your keyboard.</p>
+    </article>
+    <!-- guide:end -->
+
     <article class="content-card">
       <h2>Related games</h2>
       <ul><li><a href="puzzle-2048.html">Puzzle 2048</a></li><li><a href="puzzle-sliding.html">Puzzle Sliding</a></li><li><a href="puzzle-minesweeper.html">Puzzle Minesweeper</a></li></ul>

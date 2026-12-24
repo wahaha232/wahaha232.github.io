@@ -107,6 +107,40 @@
   <script src="../js/battleship-ui.js"></script>
 
   <div class="page page--narrow">
+    <!-- guide:start -->
+    <article class="content-card guide">
+      <h2>Battleship strategy</h2>
+      <p>The two fleets cover 17 of the 100 squares on each board, so a random shot hits about one time in six. A good search pattern does much better.</p>
+      <h3>Search in a checkerboard pattern</h3>
+      <p>The smallest ship is two squares long, so it always covers one dark and one light square of an imaginary checkerboard. If you fire only at one color, no ship can hide from you, and you need to search 50 squares instead of 100.</p>
+      <h3>Start near the middle</h3>
+      <p>A five-square ship can lie across a central square in ten different ways, but across a corner in only two. As long as you have no information, shots around the center are more likely to hit.</p>
+      <h3>After a hit, stop searching</h3>
+      <ol>
+        <li>Fire at the squares directly above, below, left and right of the hit.</li>
+        <li>When you get a second hit, you know the direction. Continue along that line.</li>
+        <li>If you reach a miss and the ship hasn't sunk, go back and try the other end.</li>
+      </ol>
+      <h3>Remember which ships are left</h3>
+      <p>Once the two-square ship is gone, the smallest target is three squares long, and you can spread your search shots further apart. A gap that is too small for any remaining ship isn't worth a shot.</p>
+      <h3>Ships may touch</h3>
+      <p>The computer places both fleets at random, and two ships can lie side by side. If you find hits that don't fit one straight line, you have probably found two ships.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>Playing on one device</h2>
+      <p>Both players use the same screen. Between turns the page hides both boards until the next player taps Ready. Pass the phone or turn the laptop before that tap.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>Battleship questions</h2>
+      <h3>Can I place my own ships?</h3>
+      <p>Not in this version. Every new game places both fleets at random, so press New Game if you want a different layout.</p>
+      <h3>Do I get another shot after a hit?</h3>
+      <p>No. Players take one shot each, whether it hits or not.</p>
+      <h3>Is it possible to fire at the same square twice?</h3>
+      <p>No. Squares you have already tried are ignored, so you can't waste a turn on them.</p>
+    </article>
+    <!-- guide:end -->
+
     <article class="content-card">
       <h2>Related games</h2>
       <ul><li><a href="chess.html">Chess</a></li><li><a href="othello.html">Othello</a></li><li><a href="checkers.html">Checkers</a></li><li><a href="ludo.html">Ludo</a></li></ul>

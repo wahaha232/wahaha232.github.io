@@ -97,6 +97,42 @@
   <script src="../js/solitaire-freecell-ui.js"></script>
 
   <div class="page page--narrow">
+    <!-- guide:start -->
+    <article class="content-card guide">
+      <h2>FreeCell strategy</h2>
+      <p>All 52 cards are visible from the first moment, so FreeCell is about planning and not about luck. Nearly every deal can be solved. In the well-known set of 32,000 numbered deals that came with Windows, only one, number 11982, is generally accepted to be impossible.</p>
+      <h3>Plan before your first move</h3>
+      <ol>
+        <li>Find the four Aces and the four Twos. The deeper they are buried, the more urgent that column is.</li>
+        <li>Look for a column you can empty quickly.</li>
+        <li>Think through the first four or five moves before you touch a card.</li>
+      </ol>
+      <h3>Free cells are for short visits</h3>
+      <p>Every occupied cell reduces what you can move. This is the longest sequence the game lets you move in one go:</p>
+      <ul>
+        <li>4 empty cells: 5 cards</li>
+        <li>3 empty cells: 4 cards</li>
+        <li>2 empty cells: 3 cards</li>
+        <li>1 empty cell: 2 cards</li>
+        <li>No empty cell: 1 card</li>
+      </ul>
+      <p>Each empty column doubles that number. With four empty cells and one empty column you can move ten cards together.</p>
+      <h3>An empty column beats an empty cell</h3>
+      <p>A cell holds one card. A column can hold a whole sequence. Avoid filling an empty column with a single low card just because you can.</p>
+      <h3>Build long sequences from the top</h3>
+      <p>A sequence starting with a King is ideal because it never has to move again. A long run built on a 6 has to be moved before you reach what lies below it.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>FreeCell questions</h2>
+      <h3>Why does the game refuse to move my sequence?</h3>
+      <p>Either the colors don't alternate all the way down, or the sequence is longer than your free cells and empty columns allow.</p>
+      <h3>Can I take a card back from the foundations?</h3>
+      <p>No, and there is no Undo in this game either. Before you send a card up, check that you don't need it to hold a lower card of the other color.</p>
+      <h3>Which card may go on an empty column?</h3>
+      <p>Any card. Unlike Klondike, FreeCell has no King-only rule.</p>
+    </article>
+    <!-- guide:end -->
+
     <article class="content-card">
       <h2>Related games</h2>
       <ul><li><a href="solitaire-klondike.html">Solitaire Klondike</a></li><li><a href="solitaire-spider.html">Solitaire Spider</a></li><li><a href="solitaire-pyramid.html">Solitaire Pyramid</a></li><li><a href="solitaire-tripeaks.html">Solitaire Tripeaks</a></li></ul>

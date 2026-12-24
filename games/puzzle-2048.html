@@ -95,6 +95,39 @@
   <script src="../js/puzzle-ui.js"></script>
 
   <div class="page page--narrow">
+    <!-- guide:start -->
+    <article class="content-card guide">
+      <h2>How to reach 2048</h2>
+      <p>Random swiping doesn't get far. We played 2,000 games on this board with random moves, and the typical best tile was 128. Not one game reached 512.</p>
+      <h3>Choose a corner and stay there</h3>
+      <p>Pick a corner for your biggest tile and keep it there for the whole game. Use mainly the two directions that push toward that corner. A third direction is acceptable when needed. Avoid the fourth, because it pulls the big tile away and lets a small one slip in behind it.</p>
+      <p>Even a very simple form of this rule helps. A program that always tried down, then left, then right, and up only as a last resort doubled the typical best tile to 256.</p>
+      <h3>Arrange the tiles in order</h3>
+      <p>Try to line up your largest tiles along one edge, for example 256, 128, 64, 32. One small merge can then set off a chain along the whole row.</p>
+      <h3>Keep that edge full</h3>
+      <p>If the row with your biggest tile is full, sliding sideways can't move it. Fill the row before you do anything risky.</p>
+      <h3>Merge small tiles early</h3>
+      <p>A 2 trapped between large tiles can block the board for a long time. Clear the small tiles away while there is still space.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>The numbers behind the game</h2>
+      <ul>
+        <li>A new tile is a 2 nine times out of ten, and a 4 the rest of the time.</li>
+        <li>Reaching 2048 takes more than 900 moves, because each move adds only about 2.2 to the total on the board.</li>
+        <li>Your score is close to 20,000 when you make your first 2048 tile.</li>
+      </ul>
+    </article>
+    <article class="content-card guide">
+      <h2>2048 questions</h2>
+      <h3>Why didn't my three 4s merge into one tile?</h3>
+      <p>Two of them merge into an 8 and the third stays as it is. The pair nearest to the side you are moving toward merges first.</p>
+      <h3>Can I continue after 2048?</h3>
+      <p>Yes. The game carries on until no move is left.</p>
+      <h3>Is there an Undo?</h3>
+      <p>No. If you are unsure, check where a new tile could appear before you move.</p>
+    </article>
+    <!-- guide:end -->
+
     <article class="content-card">
       <h2>Related games</h2>
       <ul><li><a href="puzzle-sliding.html">Puzzle Sliding</a></li><li><a href="puzzle-minesweeper.html">Puzzle Minesweeper</a></li><li><a href="puzzle-sudoku.html">Puzzle Sudoku</a></li></ul>

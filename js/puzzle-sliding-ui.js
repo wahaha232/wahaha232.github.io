@@ -40,9 +40,9 @@
     statusEl.textContent = g.isSolved() ? "Solved! 🎉" : "Slide the tiles into order (1–15), with the blank at the bottom-right.";
   }
 
-  var KEYS = { ArrowUp: "up", ArrowDown: "down", ArrowLeft: "left", ArrowRight: "right" };
+  var KEYS = { ArrowUp: "up", ArrowDown: "down", ArrowLeft: "left", ArrowRight: "right", w: "up", s: "down", a: "left", d: "right" };
   document.addEventListener("keydown", function (e) {
-    var dir = KEYS[e.key];
+    var dir = KEYS[e.key.length === 1 ? e.key.toLowerCase() : e.key];
     if (!dir) return;
     e.preventDefault();
     if (g.moveDir(dir)) render();

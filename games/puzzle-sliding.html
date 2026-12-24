@@ -89,6 +89,48 @@
   <script src="../js/puzzle-sliding-ui.js"></script>
 
   <div class="page page--narrow">
+    <!-- guide:start -->
+    <article class="content-card guide">
+      <h2>How to solve the 15-puzzle</h2>
+      <p>You don't need luck or a long search. This method solves every shuffle, one part at a time.</p>
+      <h3>Step 1: the top row</h3>
+      <ol>
+        <li>Place 1 and 2 in their squares.</li>
+        <li>Move 4 into the square where 3 belongs, in the third column.</li>
+        <li>Put 3 directly below the 4.</li>
+        <li>Bring the gap to the top-right corner. Then slide 4 to the right and 3 up. Both are in place.</li>
+      </ol>
+      <p>If you place 3 first, the 4 can't get into the corner without disturbing it. That is why the last two tiles of a row go in together.</p>
+      <h3>Step 2: the second row</h3>
+      <p>Do the same with 5, 6, 7 and 8. Don't touch the first row again.</p>
+      <h3>Step 3: the left side of the last two rows</h3>
+      <p>Now work in columns. Place 9 and 13 as a pair with the same trick turned on its side, then do 10 and 14.</p>
+      <h3>Step 4: the last four squares</h3>
+      <p>Only 11, 12, 15 and the gap remain. Move them around in a circle until they are in order.</p>
+      <h3>Using fewer moves</h3>
+      <ul>
+        <li>Before you move a tile, decide which way the gap has to travel. Most wasted moves come from the gap and not from the tile.</li>
+        <li>Move several tiles at once by leading the gap around a small loop.</li>
+        <li>Compare your move count with your own earlier games. Each shuffle differs, so one high number says little.</li>
+      </ul>
+    </article>
+    <article class="content-card guide">
+      <h2>Facts about the puzzle</h2>
+      <ul>
+        <li>About 10.5 trillion arrangements can be solved.</li>
+        <li>Exactly half of all possible arrangements can't be solved. This page never deals one, because it shuffles with 640 random legal moves from the finished board.</li>
+        <li>No solvable arrangement needs more than 80 moves with perfect play.</li>
+      </ul>
+    </article>
+    <article class="content-card guide">
+      <h2>Sliding puzzle questions</h2>
+      <h3>Which way do the arrow keys work?</h3>
+      <p>They move the tile, not the gap. The up arrow slides the tile below the gap upward.</p>
+      <h3>Can I slide a whole row at once?</h3>
+      <p>No. Each tap moves one tile next to the gap and counts as one move.</p>
+    </article>
+    <!-- guide:end -->
+
     <article class="content-card">
       <h2>Related games</h2>
       <ul><li><a href="puzzle-2048.html">Puzzle 2048</a></li><li><a href="puzzle-minesweeper.html">Puzzle Minesweeper</a></li><li><a href="puzzle-sudoku.html">Puzzle Sudoku</a></li></ul>

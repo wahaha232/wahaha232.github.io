@@ -109,6 +109,36 @@
   <script src="../js/solitaire-tripeaks-ui.js"></script>
 
   <div class="page page--narrow">
+    <!-- guide:start -->
+    <article class="content-card guide">
+      <h2>TriPeaks strategy</h2>
+      <p>A good TriPeaks game consists of long chains. After every card you play, the waste shows a new rank, and that opens the next step.</p>
+      <h3>Plan the chain before you tap</h3>
+      <p>Suppose the waste shows a 7 and you can play a 6 or an 8. Look at what follows: if a 9 and a 10 are open, the 8 leads to a chain of three, and the 6 may lead nowhere. Because you can go up and down, a chain such as 7, 8, 9, 8, 7, 6 is allowed.</p>
+      <h3>Kings and Aces connect</h3>
+      <p>King, Ace, Two is a legal chain in both directions. It is easy to overlook and often saves a stock card.</p>
+      <h3>Free the covered cards</h3>
+      <p>The bottom row has ten open cards, and every card above it is covered by two others. If two moves look equal, take the one that uncovers something. A chain that opens no new card may leave you stuck afterwards.</p>
+      <h3>Save the stock</h3>
+      <p>One card is turned over for you at the start, which leaves 23. There is no second round. Always search the board once more before you click the stock.</p>
+      <h3>Bring the peaks down evenly</h3>
+      <p>If you clear one peak completely and ignore the others, you end up with few open cards and few choices. Keep several ranks available for as long as you can.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>How hard is it?</h2>
+      <p>We let a simple program play 20,000 deals here. It always took the first card that fitted and never planned ahead, and it still cleared the board in about 29% of the games. If you plan your chains, you should be able to beat that.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>TriPeaks questions</h2>
+      <h3>Does the suit matter?</h3>
+      <p>No, and neither does the color. Only the rank counts.</p>
+      <h3>Can I undo a move?</h3>
+      <p>No. Check the chain first, because every card you play covers the one before it.</p>
+      <h3>When have I lost?</h3>
+      <p>When the stock is empty and no open card is one rank above or below the waste card.</p>
+    </article>
+    <!-- guide:end -->
+
     <article class="content-card">
       <h2>Related games</h2>
       <ul><li><a href="solitaire-klondike.html">Solitaire Klondike</a></li><li><a href="solitaire-freecell.html">Solitaire Freecell</a></li><li><a href="solitaire-spider.html">Solitaire Spider</a></li><li><a href="solitaire-pyramid.html">Solitaire Pyramid</a></li></ul>

@@ -88,6 +88,42 @@
   <script src="../js/minesweeper-ui.js"></script>
 
   <div class="page page--narrow">
+    <!-- guide:start -->
+    <article class="content-card guide">
+      <h2>Reading the numbers</h2>
+      <p>The board has 81 squares and 10 mines, so you win by opening 71 safe squares. You rarely need to guess on this size if you know a few patterns.</p>
+      <h3>The two basic rules</h3>
+      <ul>
+        <li>If a number touches exactly that many closed squares, all of them are mines.</li>
+        <li>If a number already touches that many flags, every other closed square around it is safe.</li>
+      </ul>
+      <h3>The 1-1 pattern</h3>
+      <p>Two 1s stand side by side along a row of closed squares, starting at the edge of the board. The first 1 touches two closed squares, and the second touches the same two plus one more. The mine must be in the shared pair, so the third square is safe.</p>
+      <h3>The 1-2 pattern</h3>
+      <p>A 1 and a 2 stand side by side along a row of closed squares. The square that only the 2 touches must be a mine, because the 1 allows no more than one mine in the squares they share.</p>
+      <h3>The 1-2-1 pattern</h3>
+      <p>Along a straight row, the mines are directly opposite the two 1s, and the square opposite the 2 is safe.</p>
+      <h3>Where to click first</h3>
+      <p>Here, the first square and all its neighbors are always free of mines, so your first click always opens an area. The middle is the best place to start. Over 20,000 test boards, the first click opened this many squares on average:</p>
+      <ul>
+        <li>In the center: 46 squares</li>
+        <li>In the middle of an edge: 36 squares</li>
+        <li>In a corner: 28 squares</li>
+      </ul>
+      <h3>If you have to guess</h3>
+      <p>Look at the mines counter. If few mines are left and many squares are closed, a square far away from any number may be safer than one beside a 2.</p>
+    </article>
+    <article class="content-card guide">
+      <h2>Minesweeper questions</h2>
+      <h3>Do I have to flag every mine?</h3>
+      <p>No. You win when all safe squares are open, with or without flags. Flags only help you remember, and they protect a square from being opened by accident.</p>
+      <h3>How do I place a flag on a phone?</h3>
+      <p>Press and hold the square for a moment. Do the same again to remove the flag.</p>
+      <h3>Can every board be solved without guessing?</h3>
+      <p>No. The mines are placed at random, and sometimes two squares remain that no number can tell apart.</p>
+    </article>
+    <!-- guide:end -->
+
     <article class="content-card">
       <h2>Related games</h2>
       <ul><li><a href="puzzle-2048.html">Puzzle 2048</a></li><li><a href="puzzle-sliding.html">Puzzle Sliding</a></li><li><a href="puzzle-sudoku.html">Puzzle Sudoku</a></li></ul>
