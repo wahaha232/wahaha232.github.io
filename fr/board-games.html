@@ -14,6 +14,8 @@
   <meta property="og:description" content="Jouez à 9 jeux de société classiques gratuitement, directement dans votre navigateur." />
   <meta property="og:url" content="https://wahaha232.github.io/fr/board-games.html" />
   <meta property="og:image" content="https://wahaha232.github.io/assets/games/chess.webp" />
+  <meta property="og:image:width" content="400" />
+  <meta property="og:image:height" content="400" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <link rel="canonical" href="https://wahaha232.github.io/fr/board-games.html" />
   <link rel="manifest" href="/manifest.webmanifest" />
@@ -25,9 +27,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
-  <script src="../js/consent.js"></script>
+  <script src="../js/consent.js" defer></script>
   <script src="../js/device.js"></script>
-  <script src="../js/pwa.js"></script>
+  <script src="../js/pwa.js" defer></script>
   <link rel="alternate" hreflang="en" href="https://wahaha232.github.io/board-games.html" />
   <link rel="alternate" hreflang="es" href="https://wahaha232.github.io/es/board-games.html" />
   <link rel="alternate" hreflang="fr" href="https://wahaha232.github.io/fr/board-games.html" />
@@ -35,6 +37,21 @@
   <meta name="twitter:title" content="Jeux de Société - 9 Jeux Classiques Gratuits | PlayHub" />
   <meta name="twitter:description" content="Jouez à 9 jeux de société classiques gratuitement en ligne — Échecs, Dames, Ludo, Othello, Backgammon, Jeu du Moulin, Dominos, Bataille Navale et Serpents et Échelles." />
   <meta name="twitter:image" content="https://wahaha232.github.io/assets/games/chess.webp" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Jeux de Société - 9 Jeux Classiques Gratuits | PlayHub",
+    "description": "Jouez à 9 jeux de société classiques gratuitement en ligne — Échecs, Dames, Ludo, Othello, Backgammon, Jeu du Moulin, Dominos, Bataille Navale et Serpents et Échelles.",
+    "url": "https://wahaha232.github.io/fr/board-games.html",
+    "inLanguage": "fr",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "PlayHub",
+      "url": "https://wahaha232.github.io/"
+    }
+  }
+  </script>
 </head>
 <body>
   <div class="page page--narrow">
@@ -55,7 +72,7 @@
     <div class="game-grid">
       <a class="game-card game-card--active" href="../games/chess.html" aria-label="Échecs Faciles">
         <span class="game-card__thumb">
-          <img src="../assets/games/chess.webp" alt="Échecs Faciles" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/chess.webp" alt="Échecs Faciles" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Échecs Faciles</span>
@@ -65,7 +82,7 @@
 
       <a class="game-card game-card--active" href="../games/checkers.html" aria-label="Dames">
         <span class="game-card__thumb">
-          <img src="../assets/games/checkers.webp" alt="Dames" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/checkers.webp" alt="Dames" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Dames</span>
@@ -75,7 +92,7 @@
 
       <a class="game-card game-card--active" href="../games/ludo.html" aria-label="Ludo">
         <span class="game-card__thumb">
-          <img src="../assets/games/ludo.webp" alt="Ludo" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/ludo.webp" alt="Ludo" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Ludo</span>
@@ -85,7 +102,7 @@
 
       <a class="game-card game-card--active" href="../games/othello.html" aria-label="Othello Reversi">
         <span class="game-card__thumb">
-          <img src="../assets/games/othello.webp" alt="Othello Reversi" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/othello.webp" alt="Othello Reversi" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Othello Reversi</span>
@@ -95,7 +112,7 @@
 
       <a class="game-card game-card--active" href="../games/backgammon.html" aria-label="Backgammon">
         <span class="game-card__thumb">
-          <img src="../assets/games/backgammon.webp" alt="Backgammon" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/backgammon.webp" alt="Backgammon" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Backgammon</span>
@@ -105,7 +122,7 @@
 
       <a class="game-card game-card--active" href="../games/morris.html" aria-label="Jeu du Moulin">
         <span class="game-card__thumb">
-          <img src="../assets/games/morris.webp" alt="Jeu du Moulin" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/morris.webp" alt="Jeu du Moulin" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Jeu du Moulin</span>
@@ -115,7 +132,7 @@
 
       <a class="game-card game-card--active" href="../games/dominoes.html" aria-label="Dominos">
         <span class="game-card__thumb">
-          <img src="../assets/games/dominoes.webp" alt="Dominos" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/dominoes.webp" alt="Dominos" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Dominos</span>
@@ -125,7 +142,7 @@
 
       <a class="game-card game-card--active" href="../games/battleship.html" aria-label="Bataille Navale Classique">
         <span class="game-card__thumb">
-          <img src="../assets/games/battleship.webp" alt="Bataille Navale Classique" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/battleship.webp" alt="Bataille Navale Classique" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Bataille Navale Classique</span>
@@ -135,7 +152,7 @@
 
       <a class="game-card game-card--active" href="../games/snakes-ladders.html" aria-label="Serpents et Échelles">
         <span class="game-card__thumb">
-          <img src="../assets/games/snakes-ladders.webp" alt="Serpents et Échelles" loading="lazy" width="400" height="400" />
+          <img src="../assets/games/snakes-ladders.webp" alt="Serpents et Échelles" loading="lazy" width="400" height="400" decoding="async" />
         </span>
         <span class="game-card__meta">
           <span class="game-card__name">Serpents et Échelles</span>
