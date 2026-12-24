@@ -13,7 +13,7 @@
 // - To disable: unregister the worker / delete the "playhub-" caches.
 // ═══════════════════════════════════════════════════════════════
 
-var CACHE_VERSION = "playhub-v1";
+var CACHE_VERSION = "playhub-v2";
 
 self.addEventListener("install", function () {
   self.skipWaiting();
