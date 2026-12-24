@@ -42,8 +42,10 @@
     if (this.player.y < 0) this.player.y = 0;
     if (this.player.y > this.height - this.player.h) this.player.y = this.height - this.player.h;
 
-    var target = this.ball.y - this.ai.h / 2,
-      aiSpeed = 210;
+    // 球朝電腦飛來且過了 35% 場地才追球，否則回到中央（用模擬調出的難度）
+    var tracking = this.ball.vx > 0 && this.ball.x > this.width * 0.35;
+    var target = (tracking ? this.ball.y : this.height / 2) - this.ai.h / 2,
+      aiSpeed = 160;
     if (this.ai.y < target) this.ai.y = Math.min(this.ai.y + aiSpeed * dt, target);
     else this.ai.y = Math.max(this.ai.y - aiSpeed * dt, target);
     if (this.ai.y < 0) this.ai.y = 0;

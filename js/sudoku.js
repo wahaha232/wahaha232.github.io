@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════
 // Sudoku — 遊戲引擎（純狀態/規則，與 DOM 分離）
-// 以隨機回溯產生合法終盤，再依難度挖空。棋盤為 81 格扁平陣列（0 = 空）。
+// 以隨機回溯產生合法終盤，再依難度挖空（保證唯一解）。棋盤為 81 格扁平陣列（0 = 空）。
 // ═══════════════════════════════════════════════════════════════
 
 (function (global) {
@@ -71,8 +71,42 @@
     var remove = counts[this.difficulty] || 44;
     var order = [];
     for (var i = 0; i < 81; i++) order.push(i);
-    this._perm(order);
-    for (var k = 0; k < remove; k++) this.puzzle[order[k]] = 0;
+    for (;;) {
+      this._perm(order);
+      var dug = 0;
+      for (var k = 0; k < 81 && dug < remove; k++) {
+        this.puzzle[order[k]] = 0;
+        if (this.countSolutions(this.puzzle.slice(), 2) === 1) dug++;
+        else this.puzzle[order[k]] = this.solution[order[k]];
+      }
+      if (dug === remove) return;
+      this.solution = this._generate(); // 這個終盤挖不到目標格數，換一個
+      this.puzzle = this.solution.slice();
+    }
+  };
+
+  // 計算解的數量，數到 limit 就停；每次先填候選最少的空格
+  Sudoku.prototype.countSolutions = function (board, limit) {
+    var best = -1,
+      cand = null;
+    for (var i = 0; i < 81; i++) {
+      if (board[i]) continue;
+      var c = [];
+      for (var v = 1; v <= 9; v++) if (this._valid(board, i, v)) c.push(v);
+      if (!cand || c.length < cand.length) {
+        best = i;
+        cand = c;
+        if (c.length < 2) break;
+      }
+    }
+    if (best < 0) return 1;
+    var n = 0;
+    for (var k = 0; k < cand.length && n < limit; k++) {
+      board[best] = cand[k];
+      n += this.countSolutions(board, limit - n);
+    }
+    board[best] = 0;
+    return n;
   };
 
   Sudoku.prototype.isGiven = function (idx) {

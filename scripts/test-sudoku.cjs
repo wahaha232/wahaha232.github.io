@@ -51,4 +51,19 @@ function assert(c, l) { if (!c) { console.error("FAIL: " + l); process.exit(1); 
   assert(g.board[40] === 0, "value cleared");
 }
 
+// 6) 每題只有一組解，且線索數符合難度
+{
+  const givens = { easy: 43, medium: 35, hard: 27 };
+  for (const d in givens) {
+    for (let n = 0; n < 10; n++) {
+      const g = new Sudoku(d);
+      if (g.countSolutions(g.puzzle.slice(), 2) !== 1) assert(false, d + " puzzle has exactly one solution");
+      if (g.puzzle.filter(Boolean).length !== givens[d]) assert(false, d + " has " + givens[d] + " givens");
+    }
+    assert(true, d + ": 10 puzzles with " + givens[d] + " givens and one solution each");
+  }
+  const g = new Sudoku("easy");
+  assert(g.countSolutions(new Array(81).fill(0), 2) === 2, "an empty grid has more than one solution");
+}
+
 console.log("\nALL SUDOKU TESTS PASSED (" + pass + ")");
