@@ -1,0 +1,27 @@
+# 廣告版位識別碼（highrevenueformat atOptions.key）：本來就公開在每頁的廣告代碼裡，不是密鑰
+b264b0b33bb5b14e9bb42445e588c483a1feee90:js/consent.js:generic-api-key:110
+aa573985fe107ca8ec6787c9806874428672617a:board-games.html:generic-api-key:54
+aa573985fe107ca8ec6787c9806874428672617a:es/board-games.html:generic-api-key:144
+aa573985fe107ca8ec6787c9806874428672617a:es/about.html:generic-api-key:79
+aa573985fe107ca8ec6787c9806874428672617a:es/privacy.html:generic-api-key:88
+aa573985fe107ca8ec6787c9806874428672617a:es/contact.html:generic-api-key:60
+aa573985fe107ca8ec6787c9806874428672617a:fr/about.html:generic-api-key:80
+aa573985fe107ca8ec6787c9806874428672617a:fr/privacy.html:generic-api-key:89
+aa573985fe107ca8ec6787c9806874428672617a:fr/board-games.html:generic-api-key:144
+aa573985fe107ca8ec6787c9806874428672617a:fr/contact.html:generic-api-key:60
+aa573985fe107ca8ec6787c9806874428672617a:games/battleship.html:generic-api-key:77
+aa573985fe107ca8ec6787c9806874428672617a:games/backgammon.html:generic-api-key:85
+aa573985fe107ca8ec6787c9806874428672617a:games/checkers.html:generic-api-key:92
+aa573985fe107ca8ec6787c9806874428672617a:games/ludo.html:generic-api-key:88
+aa573985fe107ca8ec6787c9806874428672617a:games/chess.html:generic-api-key:88
+aa573985fe107ca8ec6787c9806874428672617a:games/dominoes.html:generic-api-key:75
+aa573985fe107ca8ec6787c9806874428672617a:games/othello.html:generic-api-key:79
+aa573985fe107ca8ec6787c9806874428672617a:games/morris.html:generic-api-key:71
+aa573985fe107ca8ec6787c9806874428672617a:games/solitaire.html:generic-api-key:87
+aa573985fe107ca8ec6787c9806874428672617a:games/snakes-ladders.html:generic-api-key:76
+aa573985fe107ca8ec6787c9806874428672617a:index.html:generic-api-key:146
+aa573985fe107ca8ec6787c9806874428672617a:shibuya/about.html:generic-api-key:274
+aa573985fe107ca8ec6787c9806874428672617a:shibuya/privacy.html:generic-api-key:187
+aa573985fe107ca8ec6787c9806874428672617a:shibuya/index.html:generic-api-key:622
+2ca003f0ae12ade57df8e21af8fe4dd7783166b1:fr/index.html:generic-api-key:150
+2ca003f0ae12ade57df8e21af8fe4dd7783166b1:es/index.html:generic-api-key:150
