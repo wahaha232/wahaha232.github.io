@@ -83,8 +83,7 @@ npm test
 │   └── <game>.js + <game>-ui.js
 ├── scripts/              # Node test scripts (one per self-built game)
 ├── games/                # playable game pages
-├── assets/               # favicon + game cover images (.webp / .svg)
-└── shibuya/              # separate Shibuya live-cam microsite
+└── assets/               # favicon + game cover images (.webp / .svg)
 ```
 
 ## Adding a game
